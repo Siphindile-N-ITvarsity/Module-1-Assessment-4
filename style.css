@@ -1,0 +1,50 @@
+/* Styling the whole page */
+body{
+    background-image: url(Cinema.jpg); 
+    background-size: cover;
+    color:deepskyblue;
+    text-align: center;
+}
+
+/* Heading style */
+h1{
+    text-align: center;
+    color: #D770AD;
+}
+
+/* Table heading style */
+th{
+    background-color: #FFD767;
+    color:black;
+    border: solid 2px;
+}
+
+/* Table styling */
+table{
+    margin-left: auto;           /* Center align table */
+    margin-right: auto;
+    border-collapse: collapse;
+    border-width: 2px;
+    width: 55%;                 /* Table size */
+    text-align: left;
+    background-color: #EFCCB7;
+}
+
+/* Table content styling */
+td{
+    border: solid 2px;
+    color: darkred;
+    border-color: black;
+}
+
+/* Styling hyperlinks */
+a{
+    font-family: Helvetica Oblique, sans-serif;
+    text-decoration: none;
+    color: #683C32;
+}
+
+/* Hover effect when mouse moves over the text */
+a:hover{
+    color: #6624A0;
+}
